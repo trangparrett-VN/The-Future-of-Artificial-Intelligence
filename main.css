@@ -1,0 +1,55 @@
+/* Trang Parrett
+    Class: CIS-2100-01: Webpage Design and Structure
+    Hands-On Project: CSS Styling Assignment
+    Due date: Nov, 16, 2026 
+*/
+
+/* Body Styles */
+body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #333333;
+}
+
+/* Main Heading (h1)*/
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3em;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #2c3e50;
+}
+
+/*   Section Headings (h2) */
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2em;
+    font-weight: 700;
+    color: #3498db;
+}
+
+/*  Paragraph Styles */
+p {
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+/*   Unordered List Styles  */
+ul {
+    line-height: 1.6;
+    margin-left: 40px;
+}
+
+/* List Item Styles */
+li {
+    margin-bottom: 10px;
+}
+
+/*   Link Styles */
+a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+}
